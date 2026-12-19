@@ -1,0 +1,45 @@
+what is dom 
+
+The HTML DOM (Document Object Model) is a structured representation of a 
+web page that allows developers to access, modify, and control its content 
+and structure using JavaScript. It powers most dynamic website interactions,
+enabling features like real-time updates, form validation, and interactive user interfaces.
+
+<html>
+<head>
+<title> Webpage Title</title>
+<body>
+<h1>This is Heading Tag</hl>
+<p>Some Text Content</p>
+List
+</bodp
+The "DOM Tree"
+                  Document
+                     |
+                    HTML
+                     |
+            ------------------
+            |                |
+           Head             Body
+            |                |
+        ----------       ----------
+        |        |       |        |
+      meta     Title    h1        h2
+
+
+
+<html>--------------------------------------------------------------------------------------------|
+  <head>----------------------------------------------------------|                               |
+    <title>gig</title>------ child element of head                |=> Container Element Head      |
+  </head>---------------------------------------------------------|                               |
+  <body>--------------------------------------------------------------|                           |                                                                                         |
+    <div>-------------------------------------------------------------|                           |
+      <h1>hello world</h1>------ child element of body                |                           |=>Container Element Body
+      <p>text</p> ------ child element of body                        |                           |
+      <ul>------------------------------------------------------------|                           |
+        <li>item 1</li>------ child element of body                   |=>Container Element Body   |
+        <li>item 2</li>------ child element of body                   |                           |
+      </ul>-----------------------------------------------------------|                           |
+    </div>------------------------------------------------------------|                           |
+  </body>                                                                                         |
+</html>-------------------------------------------------------------------------------------------|
